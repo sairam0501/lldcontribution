@@ -1,0 +1,33 @@
+1. The system will manage vehicles across different rental locations.
+2. Users can search, filter, and reserve vehicles based on their preferences.
+3. The system tracks vehicle availability and prevent booking conflict.
+4. Billing and payment processing are integrated for a complete rental cycle.
+5. The system should be scalable to handle operations across multiple cities
+
+
+Candidate Questions:
+=====================
+1. Is there any type of vehicles ?
+2. How should the system handle reservation modifications and cancellations ?
+3. Are there specific pricing strategies to implement for different vehicle types ?
+
+
+- Ideas involves entities and design patterns
+
+- RentalSystem
+- RentalStores
+- Vehicles
+- PaymentSystem
+- Reservation
+- ReservationController
+
+- Factory Pattern for Creating Vehicles
+- Singleton Pattern for Rental System
+- Strategy for Payment ( payment strategies )
+- State Design Pattern (SDP)
+- Pricing Strategy
+- Enums for VehicleType, VehicleStatus and ReservationStatus.
+
+
+
+

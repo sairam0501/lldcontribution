@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ProjectModuleManager">
+    <modules>
+      <module fileurl="file://$PROJECT_DIR$/Annotations/Annotations.iml" filepath="$PROJECT_DIR$/Annotations/Annotations.iml" />
+      <module fileurl="file://$PROJECT_DIR$/CarRentalSystem/CarRentalSystem.iml" filepath="$PROJECT_DIR$/CarRentalSystem/CarRentalSystem.iml" />
+      <module fileurl="file://$PROJECT_DIR$/LLD.iml" filepath="$PROJECT_DIR$/LLD.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Parking Lot/Parking Lot.iml" filepath="$PROJECT_DIR$/Parking Lot/Parking Lot.iml" />
+      <module fileurl="file://$PROJECT_DIR$/SnakeAndFood/SnakeAndFood.iml" filepath="$PROJECT_DIR$/SnakeAndFood/SnakeAndFood.iml" />
+      <module fileurl="file://$PROJECT_DIR$/TIC-TAC-TOE  NEW/TIC-TAC-TOE  NEW.iml" filepath="$PROJECT_DIR$/TIC-TAC-TOE  NEW/TIC-TAC-TOE  NEW.iml" />
+    </modules>
+  </component>
+</project>
